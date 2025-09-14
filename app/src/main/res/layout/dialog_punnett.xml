@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Punnett Square"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_gravity="center"
+        android:layout_marginBottom="16dp" />
+
+    <!-- Punnett Square -->
+    <TableLayout
+        android:id="@+id/tablePunnett"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:background="@android:color/black"
+        android:stretchColumns="*">
+
+        <!-- Header with gametes of the second parent -->
+        <TableRow>
+            <TextView
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:background="@android:color/white"
+                android:gravity="center"
+                android:text="" />
+            <TextView
+                android:id="@+id/header1"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:background="@android:color/white"
+                android:gravity="center"
+                android:text="A"
+                android:textStyle="bold" />
+            <TextView
+                android:id="@+id/header2"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:background="@android:color/white"
+                android:gravity="center"
+                android:text="a"
+                android:textStyle="bold" />
+        </TableRow>
+
+        <!-- First data row -->
+        <TableRow>
+            <TextView
+                android:id="@+id/row1_label"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:background="@android:color/white"
+                android:gravity="center"
+                android:text="A"
+                android:textStyle="bold" />
+            <TextView
+                android:id="@+id/cell11"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:background="@android:color/white"
+                android:gravity="center"
+                android:text="AA" />
+            <TextView
+                android:id="@+id/cell12"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:background="@android:color/white"
+                android:gravity="center"
+                android:text="Aa" />
+        </TableRow>
+
+        <!-- Second data row -->
+        <TableRow>
+            <TextView
+                android:id="@+id/row2_label"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:background="@android:color/white"
+                android:gravity="center"
+                android:text="a"
+                android:textStyle="bold" />
+            <TextView
+                android:id="@+id/cell21"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:background="@android:color/white"
+                android:gravity="center"
+                android:text="Aa" />
+            <TextView
+                android:id="@+id/cell22"
+                android:layout_width="50dp"
+                android:layout_height="50dp"
+                android:background="@android:color/white"
+                android:gravity="center"
+                android:text="aa" />
+        </TableRow>
+
+    </TableLayout>
+
+    <Button
+        android:id="@+id/btnClose"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Close"
+        android:layout_gravity="center"
+        android:layout_marginTop="16dp" />
+
+</LinearLayout>

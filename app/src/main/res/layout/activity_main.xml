@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Select trait:"
+        android:textSize="18sp"
+        android:textStyle="bold" />
+
+    <RadioGroup
+        android:id="@+id/radioTrait"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <RadioButton
+            android:id="@+id/radioColor"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Seed color (yellow/green)"
+            android:checked="true" />
+
+        <RadioButton
+            android:id="@+id/radioShape"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Seed shape (smooth/wrinkled)" />
+    </RadioGroup>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Genotype of first parent:"
+        android:textSize="16sp"
+        android:layout_marginTop="16dp" />
+
+    <RadioGroup
+        android:id="@+id/radioParent1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <RadioButton
+            android:id="@+id/p1_AA"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="AA" />
+
+        <RadioButton
+            android:id="@+id/p1_Aa"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Aa"
+            android:checked="true" />
+
+        <RadioButton
+            android:id="@+id/p1_aa"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="aa" />
+    </RadioGroup>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Genotype of second parent:"
+        android:textSize="16sp"
+        android:layout_marginTop="16dp" />
+
+    <RadioGroup
+        android:id="@+id/radioParent2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <RadioButton
+            android:id="@+id/p2_AA"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="AA" />
+
+        <RadioButton
+            android:id="@+id/p2_Aa"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Aa"
+            android:checked="true" />
+
+        <RadioButton
+            android:id="@+id/p2_aa"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="aa" />
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/buttonCross"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Cross"
+        android:layout_marginTop="24dp" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp">
+
+        <TextView
+            android:id="@+id/textResult"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Results will be here..."
+            android:textSize="16sp" />
+    </ScrollView>
+
+</LinearLayout>
