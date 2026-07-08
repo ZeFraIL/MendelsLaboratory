@@ -4,11 +4,12 @@ plugins {
 
 android {
     namespace = "zeev.fraiman.mendelslaboratory"
-    compileSdk = 36
+    compileSdk = 37
 
     defaultConfig {
         applicationId = "zeev.fraiman.mendelslaboratory"
         minSdk = 28
+        //noinspection OldTargetApi
         targetSdk = 36
         versionCode = 1
         versionName = "1.0"
